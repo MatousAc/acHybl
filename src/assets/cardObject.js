@@ -174,7 +174,7 @@ class Card {
 	giftPage() {
 		console.log(`gifting card`);
 		let giftBtn = this.container.querySelector('.deckcard-info-cardbuttons').children[1];
-		window.open(giftBtn.href + '?tamperAction=gift', '_self');
+		window.open(giftBtn.href + '?toolAction=gift', '_self');
 	}
 
 	infoPage() {
@@ -183,12 +183,12 @@ class Card {
 		window.open(href, '_blank');
 	}
 
-	manage(tamperAction) {
+	manage(toolAction) {
 		let isCardPage = window.location.href.includes('card=');
 		if (!isCardPage) return;
 		let manageLink = document.querySelector('a.manage_collections_button');
 		if (!manageLink) return;
-		manageLink.href += `&tamperAction=${tamperAction}`;
+		manageLink.href += `&toolAction=${toolAction}`;
 		manageLink.click();
 	}
 
