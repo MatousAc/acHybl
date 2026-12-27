@@ -206,7 +206,7 @@ class Card {
 				break;
 
 			case 4:
-				flag = this.container.querySelector('main.flag');
+				flag = this.container.querySelector('div.top');
 				break;
 
 			case 4:
