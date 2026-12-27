@@ -209,7 +209,7 @@ class Card {
 				flag = this.container.querySelector('div.top');
 				break;
 
-			case 4:
+			case 5:
 				flag = this.container.querySelector('article.s5-card');
 				break;
 
