@@ -209,6 +209,10 @@ class Card {
 				flag = this.container.querySelector('main.flag');
 				break;
 
+			case 4:
+				flag = this.container.querySelector('article.s5-card');
+				break;
+
 			default:
 				console.warn('Unknown card season:', this.season);
 				return;
